@@ -1,0 +1,56 @@
+/**
+ * BATUTA AI — Global Styles.
+ *
+ * Visual identity inspired by LangChain:
+ * - Dark theme: #030710 background, #7FC8FF cyan accent
+ * - Typography: Inter (UI), JetBrains Mono (code)
+ * - Card-based layouts with hover elevation
+ */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
+:root {
+  --bg-primary: #030710;
+  --bg-secondary: #0a1628;
+  --bg-card: #111827;
+  --text-primary: #ffffff;
+  --text-secondary: #94a3b8;
+  --accent-cyan: #7fc8ff;
+  --accent-blue: #3b82f6;
+  --border: #1e293b;
+  --font-ui: "Inter", system-ui, sans-serif;
+  --font-code: "JetBrains Mono", monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-ui);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code,
+pre {
+  font-family: var(--font-code);
+}
+
+a {
+  color: var(--accent-cyan);
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+a:hover {
+  opacity: 0.8;
+}
